@@ -42,6 +42,7 @@ body {
   color: var(--color-text);
 }
 
+
 h1,
 h2,
 p {
@@ -350,7 +351,7 @@ HERO
 .project-card {
   overflow: hidden;
 
-  border: 1px solid rgba(0, 255, 136, 0.2);
+  border: 1px solid var(--color-text);
   border-radius: 10px;
 
   background-color: var(--color-bg-soft);
@@ -362,17 +363,18 @@ HERO
 
 .project-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(0, 255, 136, 0.5);
+  border-color: var(--color-accent);
 }
 
 .project-image {
   aspect-ratio: 16 / 9;
-
   background-color: #16221c;
 }
 
-.project-image>img {
+.project-image > img {
+  display: block;
   width: 100%;
+  height:auto;
   object-fit: cover;
 }
 
@@ -421,7 +423,7 @@ HERO
 .project-tags span {
   padding: 0.4rem 0.7rem;
 
-  border: 1px solid rgba(0, 255, 136, 0.2);
+  border: 1px solid var(--color-accent);
   border-radius: 4px;
 
   font-family: var(--font-inter);
@@ -457,4 +459,18 @@ HERO
   }
 }
 
-/* WORKS */
+/* ORDER */
+#order-form{
+  display: flex;
+  flex-direction: column;
+}
+input , textarea{
+ padding: 10px;
+ width: 100%;
+ border:2px solid var(--color-accent);
+ border-radius: 5px;
+}
+label{
+   margin-bottom: 5px;
+   display: block;
+}

@@ -1,16 +1,43 @@
 ---
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Buzz Webz | Home">
+	<header class="page-header">
+  <h1 class="title-header-text">Buzz's Portfolio</h1>
+  <p class="title-header-subtext">
+    Welcome to my portfolio!
+  </p>
+</header>
+  <main>
+    <section class="hero">
+  <div class="hero-content">
+
+
+<p class="hero-kicker">COMPUTER SCIENCE STUDENT · WEB DEVELOPER · GRAPHICS DESIGNER </p>
+
+<h1 class="hero-title">
+  I Build For The Web.
+</h1>
+
+<p class="hero-description">
+  I'm Alabi Hamiz Ajibola, a Computer Science student at
+  Lagos State University, focused on building useful,
+  responsive and modern web experiences.
+</p>
+
+<div class="hero-actions">
+  <a href="works.html" class="hero-btn primary-btn">
+ View My Projects
+  </a>
+
+  <a href="contact.html" class="hero-btn secondary-btn">
+    Let's Talk
+  </a>
+</div>
+
+
+  </div>
+</section>
+  </main>
+</Layout>
