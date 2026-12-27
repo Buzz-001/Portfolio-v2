@@ -1,43 +1,40 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Projects from '../components/Projects.astro';
+import Order from '../components/Order.astro';
+import Contact from '../components/Contact.astro';
 ---
 
 <Layout title="Buzz Webz | Home">
-	<header class="page-header">
-  <h1 class="title-header-text">Buzz's Portfolio</h1>
-  <p class="title-header-subtext">
-    Welcome to my portfolio!
-  </p>
-</header>
+  <header class="page-header">
+    <h1 class="title-header-text">Buzz's Portfolio</h1>
+    <p class="title-header-subtext">Welcome to my portfolio!</p>
+  </header>
+
   <main>
-    <section class="hero">
-  <div class="hero-content">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-kicker">
+          COMPUTER SCIENCE STUDENT · WEB DEVELOPER · GRAPHICS DESIGNER
+        </p>
 
+        <h1 class="hero-title">I Build For The Web.</h1>
 
-<p class="hero-kicker">COMPUTER SCIENCE STUDENT · WEB DEVELOPER · GRAPHICS DESIGNER </p>
+        <p class="hero-description">
+          I'm Alabi Hamiz Ajibola, a Computer Science student at
+          Lagos State University, focused on building useful,
+          responsive and modern web experiences.
+        </p>
 
-<h1 class="hero-title">
-  I Build For The Web.
-</h1>
+        <div class="hero-actions">
+          <a href="#Projects" class="hero-btn primary-btn">View My Projects</a>
+          <a href="#Contact" class="hero-btn secondary-btn">Let's Talk</a>
+        </div>
+      </div>
+    </section>
 
-<p class="hero-description">
-  I'm Alabi Hamiz Ajibola, a Computer Science student at
-  Lagos State University, focused on building useful,
-  responsive and modern web experiences.
-</p>
-
-<div class="hero-actions">
-  <a href="works.html" class="hero-btn primary-btn">
- View My Projects
-  </a>
-
-  <a href="contact.html" class="hero-btn secondary-btn">
-    Let's Talk
-  </a>
-</div>
-
-
-  </div>
-</section>
+    <Projects />
+    <Order />
+    <Contact />
   </main>
 </Layout>
