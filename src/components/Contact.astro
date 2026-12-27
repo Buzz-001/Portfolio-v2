@@ -1,0 +1,77 @@
+---
+import { Icon } from "astro-icon/components";
+
+const WHATSAPP_NUMBER = "2349035886343";
+const EMAIL = "hbuzzplayz@gmail.com";
+const X_HANDLE = "DRealBuzz";
+const GITHUB_URL = "https://github.com/Buzz-001";
+
+const channels = [
+  {
+    label: "WhatsApp",
+    value: "Chat with me",
+    href: WHATSAPP_NUMBER ? `https://wa.me/${WHATSAPP_NUMBER}` : "",
+    icon: "simple-icons:whatsapp",
+  },
+  {
+    label: "Email",
+    value: EMAIL,
+    href: EMAIL ? `mailto:${EMAIL}` : "",
+    icon: "simple-icons:gmail",
+  },
+  {
+    label: "X",
+    value: X_HANDLE ? `@${X_HANDLE}` : "",
+    href: X_HANDLE ? `https://x.com/${X_HANDLE}` : "",
+    icon: "simple-icons:x",
+  },
+  {
+    label: "GitHub",
+    value: "See my code",
+    href: GITHUB_URL,
+    icon: "simple-icons:github",
+  },
+].filter((c) => c.href);
+---
+
+<section id="Contact" class="form-section contact-section">
+  <div class="section-head">
+    <p class="section-kicker">CONTACT</p>
+    <h2 class="section-title section-title--md">Want to get in touch?</h2>
+    <p class="section-description">
+      Reach me on any of these platforms. I'm happy to chat about projects,
+      ideas, or just say hi.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+    {channels.map((c) => (
+      <a
+        class="contact-card"
+        href={c.href}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="contact-icon">
+          <span class="contact-icon">
+            <Icon name={c.icon} size={24} />
+          </span>
+        </span>
+        <span class="contact-text">
+          <span class="contact-label">{c.label}</span>
+          <span class="contact-value">{c.value}</span>
+        </span>
+        <span class="contact-arrow" aria-hidden="true">
+          →
+        </span>
+      </a>
+    ))}
+  </div>
+
+  <div class="contact-cta">
+    <p>Ready to start a project?</p>
+    <a href="#Order" class="hero-btn primary-btn">
+      Place an Order
+    </a>
+  </div>
+</section>
