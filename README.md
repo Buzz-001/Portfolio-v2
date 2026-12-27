@@ -1,48 +1,51 @@
- HEAD
-# Astro Starter Kit: Minimal
+# Buzz Webz Portfolio
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Personal portfolio and services site for Buzz Webz: web development and graphic design.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+🔗 **Live:** https://your-site-url.com
 
-## 🚀 Project Structure
+![Screenshot](./public/BuzzWebz.png)
 
-Inside of your Astro project, you'll see the following folders and files:
+## Features
+- Single-page layout with smooth-scroll navigation
+- Projects showcase
+- Order form for web and design services
+- Contact section with social links
+- Responsive, mobile-friendly design
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Tech Stack
+- [Astro](https://astro.build)
+- HTML, CSS, JavaScript
+- astro-icon (Simple Icons)
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Getting Started
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Requires Node.js 22.23.4 or newer.
 
-Any static assets, like images, can be placed in the `public/` directory.
+    git clone https://github.com/Buzz-001/YOUR-REPO.git
+    cd YOUR-REPO
+    npm install
+    npm run dev
 
-## 🧞 Commands
+The site runs at http://localhost:4321.
 
-All commands are run from the root of the project, from a terminal:
+## Build
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+    npm run build    # outputs to /dist
+    npm run preview  # preview the build locally
 
-## 👀 Want to learn more?
+## Project Structure
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+    src/
+      components/   reusable sections (Navbar, Projects, Order, Contact)
+      layouts/      shared page shell
+      pages/        routes (index.astro)
+      styles/       global.css
+    public/         images, logos, favicon
 
-# Portfolio-v2
- 9995ba67ed41286009719f24db9cdd9c93be818a
+## Deployment
+Hosted on [Netlify/Vercel/Cloudflare Pages]. Every push to `main` redeploys automatically.
 
+## Contact
+- X: [@DRealBuzz](https://x.com/DRealBuzz)
+- GitHub: [Buzz-001](https://github.com/Buzz-001)
